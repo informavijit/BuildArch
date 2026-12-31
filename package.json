@@ -6,6 +6,10 @@
   "publisher": "AvijitKumarTewary",
   "icon": "icon.png",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/informavijit/BuildArch.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },

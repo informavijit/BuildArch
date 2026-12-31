@@ -1,7 +1,7 @@
 # BuildArch - Workspace Architecture & Design Analyzer
 
 **Publisher:** `AvijitKumarTewary`  
-**Version:** `1.0.0`  
+**Version:** `1.0.1`  
 **License:** MIT (100% Free & Open-Source for any personal, commercial, or educational purpose)
 
 **BuildArch** is a high-performance VS Code extension that analyzes any workspace (single-folder or multi-root, monorepo or microservices) and generates a detailed, self-contained **Architecture and Design report as one single HTML file**.

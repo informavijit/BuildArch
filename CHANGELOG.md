@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.1] - 2026-10-04
+
+- Added an extension icon.
+- Removed the duplicate "BuildArch:" prefix from command titles in the Command Palette.
+
+## [1.0.0] - 2026-10-03
+
+- First 1.0 release.
+
 ## [0.1.0] - 2026-10-03
 
 ### Initial Release
