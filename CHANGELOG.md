@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.2] - 2026-12-31
+
+- Updated `README.md` version and synced `package-lock.json` version.
+- Added `repository` field to `package.json`.
+- Updated `CHANGELOG.md` with prior release notes.
+
 ## [1.0.1] - 2026-10-04
 
 - Added an extension icon.

@@ -2,7 +2,7 @@
   "name": "buildarch",
   "displayName": "BuildArch",
   "description": "100% free workspace architecture & design analyzer. Supports Java, C#/.NET, C/C++, Delphi/Object Pascal, Python, JavaScript, TypeScript, React.js, Angular, Node.js, Dart/Flutter, PowerShell, Perl, Go, Rust, Kotlin, Swift, PHP, Ruby, Shell/Bash, SQL, Docker, Kubernetes, CI/CD, gRPC Proto, OpenAPI.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "AvijitKumarTewary",
   "icon": "icon.png",
   "license": "MIT",
